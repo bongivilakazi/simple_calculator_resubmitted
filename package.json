@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/bongivilakazi/simple_calculator_resubmitted#readme",
   "dependencies": {
-    "jasmine": "^3.5.0"
+    "jasmine": "^3.6.1"
   }
 }
